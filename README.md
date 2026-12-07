@@ -12,6 +12,9 @@ My collection of openMSX scripts
 * **check_debug_msgs.tcl**: checks if Tcl debugging is working
 * **psgwatcher.tcl**: watchpoint for PSG register and value
 
+## related scripts in other languages
+* **glass_to_sdasz80.py**: convert glass code to sdasz80
+
 ## very buggy/immature/WIP code
 * **codeanalyzer.tcl**: script that marks memory as CODE or DATA dynamically (as the program runs in OpenMSX). Useful for source code annotation;
 * **read-segments.tcl**: 3 methods of reading currently used segments (8kb, NEO-8 and ASCII16X)
